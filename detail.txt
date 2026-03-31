@@ -1,0 +1,50 @@
+╭─── Claude Code v2.1.87 ──────────────────────────────────────────────────────╮
+│                                                 │ Tips for getting started   │
+│                  Welcome back!                  │ Run /init to create a CLA… │
+│                                                 │ ────────────────────────── │
+│                     ▐▛███▜▌                     │ Recent activity            │
+│                    ▝▜█████▛▘                    │ No recent activity         │
+│                      ▘▘ ▝▝                      │                            │
+│                                                 │                            │
+│        qwen3.5:cloud · API Usage Billing        │                            │
+│   ~\Downloads\expense-tracker\expense-tracker   │                            │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+❯ whats the project all about?                                                  
+
+● I'll explore the project structure to understand what it's about.
+
+  Searched for 1 pattern, read 4 files (ctrl+o to expand)
+
+● This is a Flask-based expense tracking web application called "Spendly" — a
+  personal finance tracker project.
+
+  Project Overview
+
+  Tech Stack:
+  - Flask (Python web framework)
+  - SQLite database (via database/db.py)
+  - Jinja2 templates
+  - Static CSS/JS
+
+  Current State:
+  This appears to be a student learning project with placeholder routes. The
+  code includes comments like "students will implement these" indicating it's a
+  tutorial/exercise.
+
+  Features (Planned/In Progress):
+  1. User authentication (register, login, logout)
+  2. User profiles
+  3. Expense management (add, edit, delete)
+  4. Landing page with marketing content
+
+  File Structure:
+  - app.py — Main Flask application with routes
+  - database/db.py — Database utilities (to be implemented)
+  - templates/ — HTML templates (landing, register, login, base)
+  - static/ — CSS and JavaScript files
+  - requirements.txt — Dependencies (Flask, Werkzeug, pytest)
+
+  The landing page promotes features like instant expense logging, category
+  breakdowns, and time-based filtering — but most backend functionality is still
+   marked as "coming soon" placeholders.

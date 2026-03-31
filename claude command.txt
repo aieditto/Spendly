@@ -1,0 +1,178 @@
+
+  ┌───────────────────────┬─────────────────────────────────────────────────┐
+  │        Command        │                   Description                   │
+  ├───────────────────────┼─────────────────────────────────────────────────┤
+  │ /clear                │ Clear screen and reset conversation view        │
+  ├───────────────────────┼─────────────────────────────────────────────────┤
+  │ /compact              │ Summarize conversation to reduce context usage  │
+  │ [instructions]        │                                                 │
+  ├───────────────────────┼─────────────────────────────────────────────────┤
+  │ /resume [session]     │ Reopen a previous session by name or ID         │
+  ├───────────────────────┼─────────────────────────────────────────────────┤
+  │ /fork [name]          │ Branch current conversation into new session    │
+  ├───────────────────────┼─────────────────────────────────────────────────┤
+  │ /rename [name]        │ Assign a readable name to current session       │
+  ├───────────────────────┼─────────────────────────────────────────────────┤
+  │ /rewind               │ Restore a previous checkpoint in the session    │
+  ├───────────────────────┼─────────────────────────────────────────────────┤
+  │ /exit or /quit        │ End current session and return to terminal      │
+  ├───────────────────────┼─────────────────────────────────────────────────┤
+  │ /copy                 │ Select and copy specific code blocks from       │
+  │                       │ conversation                                    │
+  ├───────────────────────┼─────────────────────────────────────────────────┤
+  │ /export [filename]    │ Export session as Markdown file                 │
+  ├───────────────────────┼─────────────────────────────────────────────────┤
+  │ /help                 │ Get help with using Claude Code                 │
+  └───────────────────────┴─────────────────────────────────────────────────┘
+
+  Context & Cost
+
+  ┌──────────┬────────────────────────────────────────────────┐
+  │ Command  │                  Description                   │
+  ├──────────┼────────────────────────────────────────────────┤
+  │ /context │ Show how context window is being used          │
+  ├──────────┼────────────────────────────────────────────────┤
+  │ /cost    │ Display token usage and estimated cost         │
+  ├──────────┼────────────────────────────────────────────────┤
+  │ /usage   │ Display plan limits and current quota usage    │
+  ├──────────┼────────────────────────────────────────────────┤
+  │ /stats   │ Show usage statistics (sessions, token totals) │
+  └──────────┴────────────────────────────────────────────────┘
+
+  Project & Memory
+
+  ┌─────────┬───────────────────────────────────────────────────────────┐
+  │ Command │                        Description                        │
+  ├─────────┼───────────────────────────────────────────────────────────┤
+  │ /init   │ Create CLAUDE.md file describing project structure        │
+  ├─────────┼───────────────────────────────────────────────────────────┤
+  │ /memory │ Open persistent memory for viewing/editing                │
+  ├─────────┼───────────────────────────────────────────────────────────┤
+  │ /todos  │ Display task list Claude maintains during multi-step work │
+  └─────────┴───────────────────────────────────────────────────────────┘
+
+  Code Review & Analysis
+
+  ┌──────────────────┬──────────────────────────────────────────────────────┐
+  │     Command      │                     Description                      │
+  ├──────────────────┼──────────────────────────────────────────────────────┤
+  │ /review          │ Review current changes for quality and completeness  │
+  ├──────────────────┼──────────────────────────────────────────────────────┤
+  │ /security-review │ Scan for security issues (injection, exposed         │
+  │                  │ secrets)                                             │
+  ├──────────────────┼──────────────────────────────────────────────────────┤
+  │ /pr-comments     │ Retrieve pull request comments                       │
+  │ [id]             │                                                      │
+  ├──────────────────┼──────────────────────────────────────────────────────┤
+  │ /diff            │ Interactive diff viewer for uncommitted changes      │
+  ├──────────────────┼──────────────────────────────────────────────────────┤
+  │ /review-pr       │ Review a pull request                                │
+  └──────────────────┴──────────────────────────────────────────────────────┘
+
+  Model & Mode Control
+
+  ┌────────────────────────┬────────────────────────────────────────────────┐
+  │        Command         │                  Description                   │
+  ├────────────────────────┼────────────────────────────────────────────────┤
+  │ /model [name]          │ Switch active model (opus/sonnet/haiku)        │
+  ├────────────────────────┼────────────────────────────────────────────────┤
+  │ /plan                  │ Enable approval mode (each action requires     │
+  │                        │ confirmation)                                  │
+  ├────────────────────────┼────────────────────────────────────────────────┤
+  │ /effort                │ Control reasoning effort level                 │
+  │ [low|medium|high]      │                                                │
+  ├────────────────────────┼────────────────────────────────────────────────┤
+  │ /fast                  │ Enable faster responses for rapid iteration    │
+  ├────────────────────────┼────────────────────────────────────────────────┤
+  │ /vim                   │ Toggle Vim-style editing mode                  │
+  ├────────────────────────┼────────────────────────────────────────────────┤
+  │ /output-style [style]  │ Set default response format                    │
+  ├────────────────────────┼────────────────────────────────────────────────┤
+  │ /bugfix                │ Start a bugfix session                         │
+  └────────────────────────┴────────────────────────────────────────────────┘
+
+  System, Tools & Permissions
+
+  ┌──────────────────────┬───────────────────────────────────────────────┐
+  │       Command        │                  Description                  │
+  ├──────────────────────┼───────────────────────────────────────────────┤
+  │ /permissions         │ Control which tools run automatically         │
+  ├──────────────────────┼───────────────────────────────────────────────┤
+  │ /hooks               │ Configure actions that run at specific events │
+  ├──────────────────────┼───────────────────────────────────────────────┤
+  │ /sandbox             │ Run commands in isolated environment          │
+  ├──────────────────────┼───────────────────────────────────────────────┤
+  │ /config or /settings │ Open configuration settings                   │
+  ├──────────────────────┼───────────────────────────────────────────────┤
+  │ /add-dir [path]      │ Add directories to working scope              │
+  ├──────────────────────┼───────────────────────────────────────────────┤
+  │ /login               │ Authenticate your account                     │
+  ├──────────────────────┼───────────────────────────────────────────────┤
+  │ /logout              │ Log out and clear credentials                 │
+  ├──────────────────────┼───────────────────────────────────────────────┤
+  │ /doctor              │ Run environment diagnostics                   │
+  ├──────────────────────┼───────────────────────────────────────────────┤
+  │ /extensions          │ Manage MCP servers and extensions             │
+  ├──────────────────────┼───────────────────────────────────────────────┤
+  │ /editor              │ Open file in editor                           │
+  ├──────────────────────┼───────────────────────────────────────────────┤
+  │ /auth                │ Manage authentication                         │
+  ├──────────────────────┼───────────────────────────────────────────────┤
+  │ /worktree            │ Create an isolated git worktree               │
+  └──────────────────────┴───────────────────────────────────────────────┘
+
+  IDE, Integrations & Remote
+
+  ┌─────────────────────┬────────────────────────────────────────┐
+  │       Command       │              Description               │
+  ├─────────────────────┼────────────────────────────────────────┤
+  │ /ide                │ Display connected IDE integrations     │
+  ├─────────────────────┼────────────────────────────────────────┤
+  │ /mcp                │ Open MCP server manager                │
+  ├─────────────────────┼────────────────────────────────────────┤
+  │ /install-github-app │ Set up GitHub integration              │
+  ├─────────────────────┼────────────────────────────────────────┤
+  │ /teleport           │ Connect CLI sessions with web sessions │
+  ├─────────────────────┼────────────────────────────────────────┤
+  │ /rc                 │ Start remote control session           │
+  ├─────────────────────┼────────────────────────────────────────┤
+  │ /agents             │ Manage subagents for complex workflows │
+  ├─────────────────────┼────────────────────────────────────────┤
+  │ /plugin             │ Open plugin manager                    │
+  ├─────────────────────┼────────────────────────────────────────┤
+  │ /desktop            │ Hand off session to Desktop app        │
+  └─────────────────────┴────────────────────────────────────────┘
+
+  Task & Scheduling
+
+  ┌───────────┬──────────────────────────────────────┐
+  │  Command  │             Description              │
+  ├───────────┼──────────────────────────────────────┤
+  │ /tasks    │ List and manage tasks                │
+  ├───────────┼──────────────────────────────────────┤
+  │ /loop     │ Run a prompt on a recurring interval │
+  ├───────────┼──────────────────────────────────────┤
+  │ /schedule │ Create scheduled recurring tasks     │
+  └───────────┴──────────────────────────────────────┘
+
+  Bundle Commands (Multi-Agent Workflows)
+
+  ┌───────────┬───────────────────────────────────────────┐
+  │  Command  │                Description                │
+  ├───────────┼───────────────────────────────────────────┤
+  │ /simplify │ 3-agent review pipeline for code quality  │
+  ├───────────┼───────────────────────────────────────────┤
+  │ /batch    │ Large-scale parallel changes across files │
+  ├───────────┼───────────────────────────────────────────┤
+  │ /debug    │ Run structured debugging workflow         │
+  └───────────┴───────────────────────────────────────────┘
+
+  Custom Commands
+
+  ┌─────────┬─────────────────────────────────────────┐
+  │ Command │               Description               │
+  ├─────────┼─────────────────────────────────────────┤
+  │ /skills │ List available custom skills/commands   │
+  ├─────────┼─────────────────────────────────────────┤
+  │ /commit │ Create a git commit with staged changes │
+  └─────────┴─────────────────────────────────────────┘
